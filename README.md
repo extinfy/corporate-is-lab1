@@ -9,26 +9,36 @@
 
 1. Запустить PostgreSQL:
 
+```bash
 docker compose up -d
+```
 
 2. Создать и активировать виртуальное окружение:
 
+```bash
 python -m venv venv
 venv\Scripts\activate
+```
 
 3. Установить зависимости:
 
+```bash
 pip install django psycopg2-binary python-dotenv
+```
 
 4. Создать файл .env с настройками подключения к PostgreSQL.
 
 5. Выполнить миграции:
 
+```bash
 python manage.py migrate
+```
 
 6. Запустить сервер:
 
+```bash
 python manage.py runserver
+```
 
 ## Идея итоговой мини-ИС
 
@@ -43,7 +53,8 @@ python manage.py runserver
 Для запуска API выполните:
 
 ```bash
-python manage.py runserver```
+python manage.py runserver
+```
 
 Endpoints
 - GET /api/employees/ — список сотрудников.
