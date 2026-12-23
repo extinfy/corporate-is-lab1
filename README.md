@@ -43,7 +43,7 @@ python manage.py runserver
 Для запуска API выполните:
 
 ```bash
-python manage.py runserver
+python manage.py runserver```
 
 Endpoints
 - GET /api/employees/ — список сотрудников.
