@@ -37,3 +37,22 @@ python manage.py runserver
 их должностях и датах приёма на работу.
 В дальнейшем планируется добавить учёт отделов и
 управление информацией о персонале.
+
+## REST API
+
+Для запуска API выполните:
+
+```bash
+python manage.py runserver
+
+Endpoints
+- GET /api/employees/ — список сотрудников.
+- GET /api/employees// — получение сотрудника.
+- POST /api/employees/ — создание сотрудника.
+- PATCH /api/employees// — обновление сотрудника.
+- DELETE /api/employees// — удаление сотрудника.
+- GET /api/departments/ — список отделов.
+- GET /api/departments// — получение отдела.
+
+Пример запроса, получение списка сотрудников:
+GET http://127.0.0.1:8000/api/employees/
